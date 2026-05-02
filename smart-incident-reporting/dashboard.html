@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — Smart Incident Reporting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 4px;
+    }
+    .user-info {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: .95rem;
+      color: var(--text-secondary);
+    }
+    .btn-logout {
+      background: none;
+      border: none;
+      font-family: var(--font-ui);
+      font-size: .65rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      cursor: pointer;
+      text-decoration: underline;
+      transition: color .2s;
+    }
+    .btn-logout:hover { color: var(--text-primary); }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <div class="page-card">
+
+    <div class="top-bar">
+      <span class="user-info" id="user-name"></span>
+      <button class="btn-logout" id="logout-btn">Вийти</button>
+    </div>
+
+    <h1 class="site-title">Smart Incident Reporting</h1>
+    <p class="page-label">User Dashboard</p>
+    <hr class="header-divider">
+
+    <div class="incidents-header">
+      <h2 class="incidents-title">My Incidents</h2>
+      <a class="btn-create-new" href="create.html">+ CREATE NEW</a>
+    </div>
+
+    <div id="incidents-list"></div>
+
+  </div>
+</div>
+<script src="js/app.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
